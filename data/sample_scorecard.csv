@@ -1,0 +1,11 @@
+run_id,table_name,rule_name,rule_type,severity,status,rows_checked,rows_failed,failure_rate,checked_at
+run-sample-001,bronze_orders,orders_order_id_not_null,NOT_NULL,BLOCKING,PASS,1005,0,0.0,2026-06-01 09:30:00
+run-sample-001,bronze_orders,orders_order_id_unique,UNIQUE,BLOCKING,FAIL,1005,10,0.00995,2026-06-01 09:30:00
+run-sample-001,bronze_orders,orders_customer_id_not_null,NOT_NULL,BLOCKING,FAIL,1005,10,0.00995,2026-06-01 09:30:00
+run-sample-001,bronze_orders,orders_customer_reference,REFERENTIAL,BLOCKING,FAIL,1005,10,0.00995,2026-06-01 09:30:00
+run-sample-001,bronze_orders,orders_quantity_positive,RANGE,BLOCKING,FAIL,1005,8,0.00796,2026-06-01 09:30:00
+run-sample-001,bronze_orders,orders_unit_price_positive,RANGE,BLOCKING,PASS,1005,0,0.0,2026-06-01 09:30:00
+run-sample-001,bronze_orders,orders_total_amount_matches,EXPRESSION,BLOCKING,FAIL,1005,10,0.00995,2026-06-01 09:30:00
+run-sample-001,bronze_orders,orders_status_allowed,ALLOWED_VALUES,WARNING,PASS,1005,0,0.0,2026-06-01 09:30:00
+run-sample-001,bronze_orders,orders_freshness,FRESHNESS,WARNING,WARN,1005,5,0.00498,2026-06-01 09:30:00
+run-sample-001,bronze_orders,orders_schema,SCHEMA,BLOCKING,PASS,1005,0,0.0,2026-06-01 09:30:00
