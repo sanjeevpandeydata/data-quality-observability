@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Databricks / Spark
+.sparkStaging/
+derby.log
+metastore_db/
+spark-warehouse/
+*.parquet
+*.delta/
+
+# Data outputs (generated locally; never commit real data)
+output/
+*.csv
+!data/sample_orders.csv
+!data/sample_scorecard.csv
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
